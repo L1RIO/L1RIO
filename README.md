@@ -1,11 +1,11 @@
  Olá! Eu sou a Lírio!🌷
 
-> Estudante de Engenharia de Software
+>>> Estudante de Engenharia de Software
 
-> Atualmente estudando:
+>>> Atualmente estudando:
 - Python
 - HTML
 - CSS
 - JavaScript
 
-> Objetivo: me tornar desenvolvedora Full Stack.
+>>> Objetivo: me tornar desenvolvedora Full Stack.
