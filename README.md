@@ -10,7 +10,7 @@
 
 Sou Odalila, mas prefiro que me chamem de Lírio. Tenho 18 anos e sou estudante de Engenharia de Software.
 
-Conheci a programação por volta dos meus 13 ou 14 anos, mas tive um período de pausa. Neste ano, retomei meus estudos e minhas práticas com a tecnologia, buscando construir habilidades de forma constante e consistente.
+Conheci a programação por volta dos meus 13/14 anos, mas tive um período de pausa. Neste ano, retomei meus estudos e minhas práticas com a tecnologia, buscando construir habilidades de forma constante e consistente.
 
 Atualmente, estou explorando diferentes possibilidades profissionais para descobrir qual caminho combina mais comigo. Tenho interesse em Desenvolvimento Full Stack e em Cibersegurança, especialmente na área de Pentest e hacking ético.
 
