@@ -67,7 +67,7 @@ Gosto de aprender coisas novas, experimentar tecnologias, desenvolver projetos e
 | Engenharia de Software | UNIGRANDE | (Em andamento...) |
 | Fundamentos de Segurança Cibernética | Santander Open Academy | (Concluído) |
 | Crie um site simples usando HTML, CSS e JavaScript | Fundação Bradesco | (Concluído) |
-| Lógica de Programação | (Concluído) |
+| Lógica de Programação | Curso em Video | (Concluído) |
 
 ---
 
