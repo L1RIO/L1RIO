@@ -71,18 +71,6 @@ Gosto de aprender coisas novas, experimentar tecnologias, desenvolver projetos e
 
 ---
 
-## Onde me encontrar
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-l1rio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/l1rio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-SEU--LINKEDIN-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-LINKEDIN/)
-[![E-mail](https://img.shields.io/badge/E--mail-SEU--E--MAIL-C9184A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-E-MAIL)
-
-</div>
-
----
-
 <div align="center">
 
 <sub>Construindo minha trajetória na tecnologia, com curiosidade e dedicação.</sub>
