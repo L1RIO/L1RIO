@@ -3,10 +3,6 @@
 
 # Olá, eu sou Lírio 🌸
 
-[![GitHub](https://img.shields.io/badge/GitHub-l1rio-181717?style=for-the-badge&logo=github)](https://github.com/l1rio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-LINKEDIN/)
-[![Email](https://img.shields.io/badge/E--mail-Contato-C9184A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-E-MAIL)
-
 </div>
 
 ---
@@ -65,49 +61,14 @@ Gosto de aprender coisas novas, experimentar tecnologias, desenvolver projetos e
 
 ---
 
-## Formação complementar
+## Formação
 
 | Curso | Instituição | Informações |
 | :--- | :--- | :--- |
-| 🔐 Fundamentos de Segurança Cibernética | Santander Open Academy | [Acessar curso](https://lms.santanderopenacademy.com/courses/4114) |
-| 💻 Crie um site simples usando HTML, CSS e JavaScript | Fundação Bradesco | Modalidade: Online |
-| 🧠 Lógica de Programação | Curso em Vídeo | — |
-
-<!--
-Modelo para adicionar novos certificados:
-
-| Nome do certificado | Instituição | [Certificado](LINK-DO-CERTIFICADO) |
--->
-
----
-
-## Projetos em destaque
-
-Este espaço reúne projetos pessoais e acadêmicos. Aqui será possível acompanhar minha evolução prática e as tecnologias que venho utilizando.
-
-| Projeto | Descrição | Tecnologias | Repositório |
-| :--- | :--- | :--- | :--- |
-| **Nome do projeto** | Breve descrição do objetivo e do que o projeto faz. | Python, HTML5 ou outras tecnologias utilizadas | [Ver projeto](https://github.com/l1rio/NOME-DO-REPOSITORIO) |
-| **Nome do projeto** | Breve descrição do projeto acadêmico ou pessoal. | Tecnologias utilizadas | [Ver projeto](https://github.com/l1rio/NOME-DO-REPOSITORIO) |
-| **Próximo projeto** | Espaço reservado para uma nova experiência prática. | Tecnologias que serão utilizadas | Em breve |
-
-<!--
-Para adicionar um projeto:
-
-| **Nome** | Descrição curta | Tecnologia 1, Tecnologia 2 | [Ver repositório](URL) |
--->
-
----
-
-## Estatísticas do GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=l1rio&show_icons=true&theme=radical&hide_border=true&rank_icon=github&title_color=F72585&icon_color=C77DFF&text_color=E0A7D0&bg_color=0D1117" alt="Estatísticas gerais do GitHub de Lírio"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=l1rio&layout=compact&theme=radical&hide_border=true&title_color=F72585&text_color=E0A7D0&bg_color=0D1117" alt="Linguagens mais utilizadas por Lírio"/>
-
-</div>
+| Engenharia de Software | UNIGRANDE | (Em andamento...) |
+| Fundamentos de Segurança Cibernética | Santander Open Academy | (Concluído) |
+| Crie um site simples usando HTML, CSS e JavaScript | Fundação Bradesco | (Concluído) |
+| Lógica de Programação | (Concluído) |
 
 ---
 
