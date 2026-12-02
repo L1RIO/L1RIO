@@ -1,7 +1,7 @@
 <!-- Replace YOUR-LINKEDIN and YOUR-EMAIL with your personal information -->
 <div align="center">
 
-# Hi, I'm Lírio 🌸
+# Hi, I'm LIRIO 🌸
 
 </div>
 
