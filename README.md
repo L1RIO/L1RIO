@@ -1,26 +1,25 @@
-<!-- Substitua SEU-LINKEDIN e SEU-E-MAIL pelos seus dados pessoais -->
+<!-- Replace YOUR-LINKEDIN and YOUR-EMAIL with your personal information -->
 <div align="center">
 
-# Olá, eu sou Lírio 🌸
+# Hi, I'm Lírio 🌸
 
 </div>
 
+## About Me
 
-## Sobre mim
+I'm Odalila, but I prefer to be called Lírio. I'm a Software Engineering student.
 
-Sou Odalila, mas prefiro que me chamem de Lírio. Sou estudante de Engenharia de Software.
+I was first introduced to programming when I was around 13–14 years old, but I took a break for a while. This year, I returned to studying and practicing technology, focusing on developing my skills consistently and continuously.
 
-Conheci a programação por volta dos meus 13/14 anos, mas tive um período de pausa. Neste ano, retomei meus estudos e minhas práticas com a tecnologia, buscando construir habilidades de forma constante e consistente.
+I'm currently exploring different career paths to discover which one suits me best. I'm interested in Full Stack Development and Cybersecurity, especially Penetration Testing (Pentesting) and Ethical Hacking.
 
-Atualmente, estou explorando diferentes possibilidades profissionais para descobrir qual caminho combina mais comigo. Tenho interesse em Desenvolvimento Full Stack e em Cibersegurança, especialmente na área de Pentest e hacking ético.
-
-Gosto de aprender coisas novas, experimentar tecnologias, desenvolver projetos e investigar diferentes áreas da computação. Meu objetivo é transformar essa curiosidade em uma carreira sólida na tecnologia, evoluindo um pouco a cada dia.
+I enjoy learning new things, experimenting with technologies, building projects, and exploring different areas of computer science. My goal is to turn this curiosity into a solid career in technology, growing and improving a little every day.
 
 ---
 
-## Tecnologias
+## Technologies
 
-### Linguagens e desenvolvimento
+### Programming Languages & Web Development
 
 <div align="left">
 
@@ -31,7 +30,7 @@ Gosto de aprender coisas novas, experimentar tecnologias, desenvolver projetos e
 
 </div>
 
-### Ferramentas e tecnologias
+### Tools & Technologies
 
 <div align="left">
 
@@ -39,40 +38,40 @@ Gosto de aprender coisas novas, experimentar tecnologias, desenvolver projetos e
 
 </div>
 
-### Áreas de interesse
+### Areas of Interest
 
-- Desenvolvimento Full Stack
-- Cibersegurança
-- Pentest / Ethical Hacking
+- Full Stack Development
+- Cybersecurity
+- Penetration Testing / Ethical Hacking
 
-> Estas são tecnologias e áreas com as quais tenho contato e sigo aprendendo na prática. Ainda estou construindo minha experiência e explorando qual especialização quero desenvolver.
-
----
-
-## Atualmente estudando
-
-- Engenharia de Software
-- Python e desenvolvimento de aplicações
-- Fundamentos de desenvolvimento web
-- Conceitos de cibersegurança
-- Fundamentos de Pentest e hacking ético
-- Organização de estudos, projetos e prática constante
+> These are technologies and fields I have been exploring and learning through practice. I'm still building my experience and discovering which area I'd like to specialize in.
 
 ---
 
-## Formação
+## Currently Learning
 
-| Curso | Instituição | Informações |
+- Software Engineering
+- Python and application development
+- Web development fundamentals
+- Cybersecurity concepts
+- Pentesting and Ethical Hacking fundamentals
+- Study organization, personal projects, and continuous practice
+
+---
+
+## Education & Certifications
+
+| Course | Institution | Status |
 | :--- | :--- | :--- |
-| Engenharia de Software | UNIGRANDE | (Em andamento...) |
-| Fundamentos de Segurança Cibernética | Santander Open Academy | (Concluído) |
-| Crie um site simples usando HTML, CSS e JavaScript | Fundação Bradesco | (Concluído) |
-| Lógica de Programação | Curso em Video | (Concluído) |
+| Software Engineering | UNIGRANDE | In Progress |
+| Cybersecurity Fundamentals | Santander Open Academy | Completed |
+| Create a Simple Website Using HTML, CSS, and JavaScript | Fundação Bradesco | Completed |
+| Programming Logic | Curso em Vídeo | Completed |
 
 ---
 
 <div align="center">
 
-<sub>Construindo minha trajetória na tecnologia, com curiosidade e dedicação.</sub>
+<sub>Building my journey in technology with curiosity and dedication. 🌷</sub>
 
 </div>
